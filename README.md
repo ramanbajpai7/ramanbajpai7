@@ -4,7 +4,7 @@
 
 <p><a href="https://ramanbajpai.live">Portfolio</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/raman-bajpai-b498a61b8">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:ramanbajpai9795@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://leetcode.com/ramanbajpai">LeetCode</a></p>
 
-**React / Next.js · TypeScript · Node.js / NestJS · PostgreSQL · AI integrations**
+**React / Next.js · TypeScript · Node.js / NestJS · Python / FastAPI · AI integrations**
 
 </div>
 
@@ -13,9 +13,9 @@
 I'm Raman, a full-stack software engineer with 2+ years of product engineering experience. I work across interfaces, APIs and infrastructure, with a focus on useful SaaS products, responsive experiences and maintainable systems.
 
 **Production experience — Docsora**  
-Sole frontend owner of an AI-powered document management SaaS platform. My work spans document editing, PDF tools, digital signatures, large-file uploads and performance optimization.
+Sole frontend owner of an AI-powered document management SaaS platform. My work spans document editing, PDF tools, digital signatures, large-file uploads and performance optimization. I also built Docsora's Python AI service using FastAPI.
 
-**Next.js · TypeScript · NestJS · Zustand · Tailwind CSS · AWS S3 · Docker**
+**Next.js · TypeScript · NestJS · Python · FastAPI · Zustand · Tailwind CSS · AWS S3 · Docker**
 
 ## Selected work
 
@@ -73,10 +73,12 @@ An AI cricket coaching project: upload stance photos, review structured feedback
 | Area | Technologies |
 | :--- | :--- |
 | Frontend | React, Next.js, TypeScript, JavaScript, Tailwind CSS, Zustand |
-| Backend | Node.js, NestJS, Express, REST APIs, Webhooks, Socket.IO |
+| Backend | Python, FastAPI, Node.js, NestJS, Express |
+| APIs & real-time | REST APIs, Webhooks, Server-Sent Events (SSE), WebSockets, Socket.IO |
 | Data & messaging | PostgreSQL, MongoDB, Redis, RabbitMQ |
-| Delivery | Docker, AWS S3, Git, GitHub |
-| Applied AI | LLM APIs, structured outputs, AI-assisted product workflows |
+| Delivery | Docker, CI/CD pipelines, AWS S3, AWS SES, Git, GitHub |
+| AI project experience | RAG, embeddings, vector databases (Pinecone), prompt engineering, LLM APIs, structured outputs, AI agents, Model Context Protocol (MCP) |
+| AI-native development | Claude Code, Cursor, GitHub Copilot, AI-assisted development workflows |
 
 ## Beyond the code
 
